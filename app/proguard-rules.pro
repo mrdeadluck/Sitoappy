@@ -1,0 +1,2 @@
+-keep class com.sitoappy.** { *; }
+-keepattributes *Annotation*

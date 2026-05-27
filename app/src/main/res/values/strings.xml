@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sitoappy</string>
+
+    <!-- Main screen -->
+    <string name="add_site">Adicionar Site</string>
+    <string name="empty_hint">Toque aqui para adicionar seu primeiro site\ncomo app na área de trabalho</string>
+    <string name="open">Abrir</string>
+    <string name="add_to_home_screen">Adicionar à área de trabalho</string>
+    <string name="delete">Excluir</string>
+    <string name="confirm_delete">Excluir \"%s\"?</string>
+
+    <!-- Add web app screen -->
+    <string name="add_site_title">Transformar site em app</string>
+    <string name="url_hint">URL do site (ex: youtube.com)</string>
+    <string name="fetch_info">Buscar informações do site</string>
+    <string name="app_name_label">Nome do app</string>
+    <string name="create_app">Criar app e adicionar ícone</string>
+    <string name="cancel">Cancelar</string>
+    <string name="enter_url">Digite o endereço do site</string>
+    <string name="enter_name">Digite um nome para o app</string>
+    <string name="app_added">"%s" adicionado!</string>
+
+    <!-- WebApp activity -->
+    <string name="back">Voltar</string>
+    <string name="forward">Avançar</string>
+    <string name="refresh">Atualizar</string>
+    <string name="share_url">Compartilhar URL</string>
+    <string name="close">Fechar</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_not_supported">Seu launcher não suporta atalhos. Adicione o ícone manualmente.</string>
+</resources>

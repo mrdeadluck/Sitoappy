@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Thin progress bar at top -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:max="100"
+        android:visibility="gone"
+        android:progressTint="?attr/colorPrimary"
+        android:progressBackgroundTint="@android:color/transparent" />
+
+    <!-- Overlay controls (shown on long-press, hidden by default) -->
+    <FrameLayout
+        android:id="@+id/overlayRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:alpha="0"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:orientation="vertical"
+            android:background="?attr/colorSurface"
+            android:paddingTop="12dp"
+            android:paddingBottom="24dp"
+            android:paddingHorizontal="8dp"
+            android:elevation="8dp">
+
+            <!-- App title bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="8dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    android:id="@+id/tvAppName"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="?attr/colorOnSurface"
+                    android:ellipsize="end"
+                    android:singleLine="true" />
+
+                <ImageButton
+                    android:id="@+id/btnOverlayClose"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_close"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/close"
+                    android:tint="?attr/colorOnSurface" />
+
+            </LinearLayout>
+
+            <!-- Navigation row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <ImageButton
+                    android:id="@+id/btnOverlayBack"
+                    android:layout_width="64dp"
+                    android:layout_height="56dp"
+                    android:src="@drawable/ic_arrow_back"
+                    android:background="?attr/selectableItemBackground"
+                    android:contentDescription="@string/back"
+                    android:tint="?attr/colorOnSurface" />
+
+                <ImageButton
+                    android:id="@+id/btnOverlayForward"
+                    android:layout_width="64dp"
+                    android:layout_height="56dp"
+                    android:src="@drawable/ic_arrow_forward"
+                    android:background="?attr/selectableItemBackground"
+                    android:contentDescription="@string/forward"
+                    android:tint="?attr/colorOnSurface" />
+
+                <ImageButton
+                    android:id="@+id/btnOverlayRefresh"
+                    android:layout_width="64dp"
+                    android:layout_height="56dp"
+                    android:src="@drawable/ic_refresh"
+                    android:background="?attr/selectableItemBackground"
+                    android:contentDescription="@string/refresh"
+                    android:tint="?attr/colorOnSurface" />
+
+                <ImageButton
+                    android:id="@+id/btnOverlayShare"
+                    android:layout_width="64dp"
+                    android:layout_height="56dp"
+                    android:src="@drawable/ic_share"
+                    android:background="?attr/selectableItemBackground"
+                    android:contentDescription="@string/share_url"
+                    android:tint="?attr/colorOnSurface" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</FrameLayout>
